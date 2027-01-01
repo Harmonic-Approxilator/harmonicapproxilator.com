@@ -27,13 +27,13 @@ I'm also extremely interested in General Relativity, Classical and Quantum Field
 
 ## Recent visits
 Institute of Theoretical Physics (Utrecht)
-![pic](/images/Utrecht.jpeg){: width="200"px}
+![pic](/images/Utrecht.jpeg){: width="200"px height="100"px}
 
 GeoMPhys group- CUNEF (Madrid)
-![pic](/images/Madrid.jpeg){: width="200"px}
+![pic](/images/Madrid.jpeg){: width="200"px height="100"px}
 
 Theoretical physics lab- Institute of Physics (Tartu)
-![pic](/images/Tartu.jpeg){: width="200"px}
+![pic](/images/Tartu.jpeg){: width="200"px height="100"px}
 
 Scuola Superiore Meridionale (Napoli) - May 2026
 

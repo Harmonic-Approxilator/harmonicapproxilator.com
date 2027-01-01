@@ -25,20 +25,34 @@ To a broader extent I am also interested in understanding at a more fundamental 
 
 I'm also extremely interested in General Relativity, Classical and Quantum Field Theory, as well as some topics in mathematical physics and mathematics and I am currently working on certain aspects of QFT in curved space-time and mathematical relativity.
 
+<style>
+.visit-photo {
+  display: block;
+  max-height: 180px;
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  margin: 10px 0 20px;
+}
+</style>
+
 ## Recent visits
+
 Institute of Theoretical Physics (Utrecht)
-![pic](/images/Utrecht.jpeg){: width="200"px height="50"px}
 
-GeoMPhys group- CUNEF (Madrid)
-![pic](/images/Madrid.jpeg){: width="200"px height="100"px}
+![Utrecht](/images/Utrecht.jpeg){: .visit-photo}
 
-Theoretical physics lab- Institute of Physics (Tartu)
-![pic](/images/Tartu.jpeg){: width="200"px height="100"px}
+GeoMPhys group - CUNEF (Madrid)
 
-Scuola Superiore Meridionale (Napoli) - May 2026
+![Madrid](/images/Madrid.jpeg){: .visit-photo}
 
-Scuola Superiore Meridionale (Napoli) - June 2025
-![pic](/images/SSM.jpg){: width="200"px}
+Theoretical Physics Lab - Institute of Physics (Tartu)
+
+![Tartu](/images/Tartu.jpeg){: .visit-photo}
+ 
+Scuola Superiore Meridionale (Napoli) - June 2025 and May 2026
+
+![Napoli](/images/SSM.jpg){: .visit-photo}
 
 ## Other hobbies
 In my free time, I like to read about the philosophy of science, comic books , play video games (especially RPGs), watch movies and drink coffee (I went down the espresso rabbit hole a while ago). I also have been practicing Muay thai for some years now semi-regularly. 

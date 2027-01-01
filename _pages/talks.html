@@ -16,6 +16,8 @@ conferences:
     event: "Workshop on Generalised Maxwell Theories"
     place: "Bremen, Germany"
     url: "https://www.zarm.uni-bremen.de/gmt2026/schedule.html#dib"
+    photo: "/publications/Bremen.jpeg"
+    photo_alt: "Workshop on Generalised Maxwell Theories, Bremen 2026"
 
   - title: "GNLED: classical picture and effective mass generation"
     date: "2025-10"
@@ -23,6 +25,8 @@ conferences:
     event: "Quantum Universe"
     place: "Avellino, Italy"
     url: "https://www.quantumuniverse.it/program-2025/"
+     photo: "/publications/Avellino.jpeg"
+    photo_alt: "Quantum Universe, Avellino 2025"
 
   - title: "Extended theories of electromagnetism: effective mass in non-linear theories"
     date: "2024-08"
@@ -121,8 +125,14 @@ seminars:
     {% for talk in entries %}
       {% assign photo = nil %}
       {% if talk.photo and talk.photo != empty %}
-        {% assign path = "/images/" | append: talk.photo %}
-        {% assign photo = site.static_files | where: "path", path | first %}
+        {% assign prefix = talk.photo | slice: 0, 1 %}
+        {% if prefix == "/" %}
+          {% assign photo = talk.photo %}
+        {% else %}
+          {% assign path = "/images/" | append: talk.photo %}
+          {% assign file = site.static_files | where: "path", path | first %}
+          {% assign photo = file.path %}
+        {% endif %}
       {% endif %}
       {% assign note = talk.abstract %}
       {% if talk.source and note == nil %}
@@ -142,7 +152,7 @@ seminars:
           {% endif %}
         </div>
         {% if photo %}
-          {% assign image_url = photo.path | relative_url %}
+          {% assign image_url = photo | relative_url %}
           <figure>
             <a class="photo" href="{{ image_url | escape }}" aria-label="Enlarge group photo from {{ talk.event | escape }}">
               <img src="{{ image_url | escape }}" alt="{{ talk.photo_alt | default: talk.event | escape }}" loading="lazy" decoding="async">

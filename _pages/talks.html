@@ -18,6 +18,12 @@ conferences:
     url: "https://www.zarm.uni-bremen.de/gmt2026/schedule.html#dib"
     photo: "/publications/Bremen.jpeg"
     photo_alt: "Workshop on Generalised Maxwell Theories, Bremen 2026"
+    details: >-
+      Invited talk at the Workshop on Generalised Maxwell Theories
+      in Bremen, Germany. I presented the dispersion relations and
+      canonical gauge structure of GNLED, highlighting the coexistence
+      of a massive pole with gauge invariance and two propagating
+      degrees of freedom.
 
   - title: "GNLED: classical picture and effective mass generation"
     date: "2025-10"
@@ -27,6 +33,11 @@ conferences:
     url: "https://www.quantumuniverse.it/program-2025/"
     photo: "/publications/Avellino.jpeg"
     photo_alt: "Quantum Universe, Avellino 2025"
+    details: >-
+      Contributed talk at Quantum Universe in Avellino, Italy.
+      I presented a classical mechanism for effective photon mass
+      generation in generalised non-linear electrodynamics, through
+      a field redefinition and the mechanical reduction of the model.
 
   - title: "Extended theories of electromagnetism: effective mass in non-linear theories"
     date: "2024-08"
@@ -134,7 +145,7 @@ seminars:
           {% assign photo = file.path %}
         {% endif %}
       {% endif %}
-      {% assign note = talk.abstract %}
+      {% assign note = talk.abstract | default: talk.details %}
       {% if talk.source and note == nil %}
         {% assign record = site.publications | where: "permalink", talk.source | first %}
         {% assign note = record.excerpt %}

@@ -114,7 +114,9 @@ seminars:
   .dib-talks summary::before { content:"+"; display:inline-block; width:1.1em; font-weight:400; }
   .dib-talks details[open] summary::before { content:"−"; }
   .dib-talks figure { display:block; margin:0; }
-  .dib-talks figure img { width:100%; height:auto; display:block; margin:0; border-radius:.25rem; }
+  .dib-talks figure img { aspect-ratio: 3 / 2;
+object-fit: cover;
+object-position: center 56%; width:100%; height:auto; display:block; margin:0; border-radius:.25rem; }
   .dib-talks .photo { display:block; cursor:zoom-in; }
   .dib-talks figcaption { margin:.35rem 0 0; font-family:inherit; font-style:normal;
     font-size:.72rem; color:var(--muted); line-height:1.4; }

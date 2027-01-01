@@ -7,6 +7,7 @@ excerpt: "Photon mass, gauge symmetry and the propagation of light in electromag
 ---
 
 # Generalised Electrodynamics 
+{% include maxwell-hexagon.html %}
 # Electrodynamics in curved spacetime
 # (Modified) Gravity 
 # Classification of field theories

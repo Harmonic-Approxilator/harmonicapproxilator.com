@@ -27,7 +27,7 @@ I'm also extremely interested in General Relativity, Classical and Quantum Field
 
 ## Recent visits
 Institute of Theoretical Physics (Utrecht)
-![pic](/images/Utrecht.jpeg){: width="200"px height="100"px}
+![pic](/images/Utrecht.jpeg){: width="200"px height="50"px}
 
 GeoMPhys group- CUNEF (Madrid)
 ![pic](/images/Madrid.jpeg){: width="200"px height="100"px}

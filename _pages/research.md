@@ -18,9 +18,7 @@ excerpt: "Photon mass, gauge symmetry and the propagation of light in electromag
   and then showed how such background can generate an effective photon mass.
 </p>
 
-<p style="border-left: 3px solid #674887;
-          padding-left: 1em;
-          margin: 1.2em 0;">>
+<p>
   The search for the
   <a href="https://arxiv.org/abs/2609.39470">
     gauge structure of GNLED</a>
@@ -32,4 +30,19 @@ excerpt: "Photon mass, gauge symmetry and the propagation of light in electromag
 # Electrodynamics in curved spacetime
 # (Modified) Gravity 
 # Classification of field theories
+<style>
+  #main .gnled a,
+  #main .gnled a:visited {
+    color: #4B236F;
+    font-weight: 500;
+    text-decoration: underline;
+    text-decoration-color: #67488780;
+    text-underline-offset: 3px;
+  }
 
+  #main .gnled a:hover,
+  #main .gnled a:focus-visible {
+    color: #302039;
+    text-decoration-color: #302039;
+  }
+</style>

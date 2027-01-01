@@ -1,0 +1,41 @@
+/* Keep the logo inside the site's existing 70px masthead. */
+.masthead .masthead__inner-wrap {
+  padding-block: 0;
+}
+
+#site-nav .masthead__menu-item--lg > a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: max-content;
+  max-width: calc(100vw - 7rem);
+  height: 70px;
+  padding-block: 0;
+  white-space: nowrap;
+}
+
+/* The theme uses ::before for the hover underline. */
+#site-nav .masthead__menu-item--lg > a::after {
+  content: "";
+  order: -1;
+  width: 56px;
+  height: 56px;
+  background: url("../../images/maxwell-hexagon.png") center / contain no-repeat;
+  filter: brightness(0) invert(1);
+  opacity: 0.935;
+}
+
+/* Leave room for the menu button once the other links collapse. */
+#site-nav .masthead__menu-item--lg:only-child {
+  padding-right: 0;
+}
+
+/* Reserve space as the theme moves links into the dropdown on resize. */
+#site-nav:has(.hidden-links > li) .visible-links > li:last-child:not(:first-child) {
+  padding-right: 46px;
+}
+
+#site-nav > button {
+  top: 50%;
+  transform: translateY(-50%);
+}

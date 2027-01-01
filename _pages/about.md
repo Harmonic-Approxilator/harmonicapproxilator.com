@@ -36,27 +36,110 @@ I'm also extremely interested in General Relativity, Classical and Quantum Field
 }
 </style>
 
-## Recent visits
-
-Institute of Theoretical Physics (Utrecht)
-
-![Utrecht](/images/Utrecht.jpeg){: .visit-photo}
-
-GeoMPhys group - CUNEF (Madrid)
-
-![Madrid](/images/Madrid.jpeg){: .visit-photo}
-
-Theoretical Physics Lab - Institute of Physics (Tartu)
-
-![Tartu](/images/Tartu.jpeg){: .visit-photo}
- 
-Scuola Superiore Meridionale (Napoli) - June 2025 and May 2026
-
-![Napoli](/images/SSM.jpg){: .visit-photo}
-
 ## Other hobbies
 In my free time, I like to read about the philosophy of science, comic books , play video games (especially RPGs), watch movies and drink coffee (I went down the espresso rabbit hole a while ago). I also have been practicing Muay thai for some years now semi-regularly. 
-
 ![pic](images/Oran.jpg){: width="800px"} 
 
-------
+display: flex;
+  align-items: center;
+  flex: 1;
+  gap: 1em;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: #4B236F;
+  font-size: .76rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+#recent-visits h2::after {
+  content: "";
+  height: 1px;
+  background: #b9a6ca;
+  flex: 1;
+}
+
+#recent-visits a {
+  color: #4B236F;
+  text-decoration: none;
+  font-size: .83rem;
+}
+
+#recent-visits .photos {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+#recent-visits img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3/2;
+  object-fit: cover;
+  border-radius: .25rem;
+  margin-bottom: .55rem;
+}
+
+#recent-visits strong {
+  display: block;
+  font: bold 1.05rem/1.3 Georgia, serif;
+}
+
+#recent-visits span {
+  color: #62586c;
+  font-size: .8rem;
+}
+
+#recent-visits a:hover strong {
+  text-decoration: underline;
+}
+
+@media (max-width: 46em) {
+  #recent-visits .photos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+</style>
+
+<section id="recent-visits">
+  <header>
+    <h2>Recent visits</h2>
+    <a href="/cv/#scientific-visits">Visits in my CV →</a>
+  </header>
+
+  <div class="photos">
+
+    <a href="/images/Utrecht.jpeg"
+       title="Institute for Theoretical Physics, Utrecht University">
+      <img src="/images/Utrecht.jpeg" alt="Utrecht"
+           style="object-position:50% 42%">
+      <strong>Utrecht</strong>
+      <span>Dec 2026</span>
+    </a>
+
+    <a href="/images/Madrid.jpeg"
+       title="GeoMPhys group, CUNEF University">
+      <img src="/images/Madrid.jpeg" alt="Madrid"
+           style="object-position:50% 85%">
+      <strong>Madrid</strong>
+      <span>Nov 2026</span>
+    </a>
+
+    <a href="/images/Tartu.jpeg"
+       title="Laboratory of Theoretical Physics, University of Tartu">
+      <img src="/images/Tartu.jpeg" alt="Tartu"
+           style="object-position:50% 45%">
+      <strong>Tartu</strong>
+      <span>Jul 2026</span>
+    </a>
+
+    <a href="/images/SSM.jpg"
+       title="Scuola Superiore Meridionale">
+      <img src="/images/SSM.jpg" alt="Napoli">
+      <strong>Napoli</strong>
+      <span>Jun 2025 · May 2026</span>
+    </a>
+
+  </div>
+</section>

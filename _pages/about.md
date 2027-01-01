@@ -40,6 +40,24 @@ I'm also extremely interested in General Relativity, Classical and Quantum Field
 In my free time, I like to read about the philosophy of science, comic books , play video games (especially RPGs), watch movies and drink coffee (I went down the espresso rabbit hole a while ago). I also have been practicing Muay thai for some years now semi-regularly. 
 ![pic](images/Oran.jpg){: width="800px"} 
 
+
+<style>
+body[style*="margin-bottom"]:has(#recent-visits) {
+  padding-bottom: 0;
+}
+
+#recent-visits {
+  margin-top: 2rem;
+}
+
+#recent-visits header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+#recent-visits h2 {
 display: flex;
   align-items: center;
   flex: 1;

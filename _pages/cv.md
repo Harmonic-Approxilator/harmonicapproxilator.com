@@ -137,12 +137,6 @@ Research internships at the University of Orléans and LPC2E.
 - **Tom Cooper** · M1 · 4 months, 2023  
   The time–energy uncertainty principle in quantum mechanics.
 
-## Skills
-
-- **Mathematics** · Differential geometry, algebra, group theory, real and complex analysis, Fourier analysis.
-- **Physics** · Classical and quantum field theory, general relativity, mathematical modelling.
-- **Computing** · Python, C, C++, Mathematica and Git.
-- **Communication** · Teaching, scientific writing and public outreach.
 
 ## Languages
 

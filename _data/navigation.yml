@@ -9,6 +9,8 @@ main:
     url: /publications/
   - title: "Conferences"
     url: /talks/
+  - title: "Research"
+    url: /research/
    # url: "https://inspirehep.net/authors/2732646"
   # title: "Talks"
     #url: /talks/    

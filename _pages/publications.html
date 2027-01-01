@@ -3,35 +3,184 @@ layout: archive
 title: "Publications"
 permalink: /publications/
 author_profile: true
+
+# Edit the bibliography here. Set selected: true to feature a paper.
+# Use the identifier alone for arxiv and doi. With only a DOI, the title opens the journal.
+# "source" reuses an existing _publications abstract. New records can use abstract: >-
+# followed by indented text, or summary: >- for a short account.
+papers:
+  - title: "Dispersion relation, propagation features and canonical gauge structure of GNLED"
+    selected: true
+    year: 2026
+    authors: "A. Dib, J. A. Helayël-Neto, T. Prokopec, A. D. A. M. Spallicci and Y. Temmam"
+    arxiv: "2609.39470"
+    summary: >-
+      Can a photon have a massive dispersion relation and still propagate only two polarisations?
+      We study the quadratic photon sector of generalised non-linear electrodynamics on a prescribed
+      background. For a constant, purely spacelike background vector the transverse propagator has
+      a massive pole, while the longitudinal singularity depends on the gauge choice. The Hamiltonian
+      analysis gives two first-class constraints, two physical degrees of freedom and a positive
+      Hamiltonian in this regime.
+
+  - title: "Extended theories of electrodynamics in f(R) gravity"
+    selected: true
+    year: 2026
+    authors: "F. Bajardi, M. Benetti, S. Capozziello and A. Dib"
+    journal: "Annals of Physics 489, 170443"
+    doi: "10.1016/j.aop.2026.170443"
+    arxiv: "2603.16979"
+    summary: >-
+      We ask which extensions of electrodynamics arise when the gravitational and electromagnetic
+      invariants enter the action through independent functions. One branch of the field equations
+      generalises the Klein–Gordon equation. Another describes a massless non-linear theory.
+      In the flat-spacetime limit, the construction recovers both the Plebański class and
+      Bopp–Podolsky electrodynamics.
+
+  - title: "Generalised non-linear electrodynamics: classical picture and effective mass generation"
+    selected: true
+    year: 2026
+    authors: "A. Dib, A. D. A. M. Spallicci and J. A. Helayël-Neto"
+    journal: "European Physical Journal C 86, 83"
+    doi: "10.1140/epjc/s10052-026-15308-9"
+    arxiv: "2507.05277"
+    source: "/publication/GNLEDMass"
+
+  - title: "Massive photon propagator for Generalised Electromagnetism in cosmological spaces"
+    year: 2026
+    authors: "A. Dib, Y. E. Deniz and T. Prokopec"
+    arxiv: "2612.31501"
+    summary: >-
+      We construct the photon propagator in an expanding universe at leading adiabatic order.
+      The massive mode of generalised electromagnetism retains two physical degrees of freedom.
+      In the conformal Weyl frame its mass scale is independent of the expansion, whereas the
+      de Broglie–Proca mass scales with the scale factor. At one loop, both the vacuum and
+      thermal contributions to the energy density redshift as radiation.
+
+  - title: "Generalized Aichelburg–Sexl and self-force for photons"
+    year: 2026
+    authors: "A. Dib, A. Garnier and A. D. A. M. Spallicci"
+    journal: "International Journal of Geometric Methods in Modern Physics 23, 2550278"
+    doi: "10.1142/S0219887825502780"
+    arxiv: "2507.00767"
+    source: "/publication/AichelburgSexlGen"
+
+  - title: "Photon frequency variation in non-linear electro-magnetism"
+    year: 2024
+    authors: "A. D. A. M. Spallicci, A. Dib and J. A. Helayël-Neto"
+    journal: "Physics Letters B 855, 138773"
+    doi: "10.1016/j.physletb.2024.138773"
+    arxiv: "2404.18951"
+    source: "/publication/NlemFreqShift"
+
+  - title: "Testing the Ampère–Maxwell law on the photon mass and Lorentz symmetry violation with MMS multi-spacecraft data"
+    year: 2024
+    authors: "A. D. A. M. Spallicci, G. Sarracino, O. Randriamboarison, J. A. Helayël-Neto and A. Dib"
+    journal: "European Physical Journal Plus 139, 551"
+    doi: "10.1140/epjp/s13360-024-05200-4"
+    arxiv: "2205.02487"
+    source: "/publication/MMSpaper1"
 ---
 
-{% if site.author.googlescholar %}
- I will only reference the most recent/relevant articles on this website. <div class="wordwrap">You can find all of my publications on
-   <a href="{{site.author.arxiv}}">my InspireHep profile</a>.</div>  Feel free to contact me by email if you have any questions or wish to acccess certain of the presentations.
-{% endif %}
+<style>
+  .dib-papers { --ink:#302c36; --muted:#62586c; --plum:#4b236f; --rule:#d8d0df; color:var(--ink); max-width:52rem; }
+  .dib-papers h2 { display:flex; gap:1em; align-items:center; margin:2.1rem 0 .1rem;
+    color:var(--plum); font-size:.76rem; letter-spacing:.12em; text-transform:uppercase; }
+  .dib-papers h2::after { content:""; height:1px; background:#b9a6ca; flex:1; }
+  .dib-papers article { padding:1.13rem 0 1.15rem; display:grid; grid-template-columns:3.85rem minmax(0,1fr); gap:.15rem; }
+  .dib-papers article + article { border-top:1px solid var(--rule); }
+  .dib-papers time { color:#674887; font-variant-numeric:tabular-nums; font-size:.86rem; padding-top:.13rem; }
+  .dib-papers h3 { margin:0; font:bold 1.18rem/1.26 Georgia,serif; text-wrap:pretty; }
+  .dib-papers p { margin:.38rem 0 0; line-height:1.52; font-size:.9rem; }
+  .dib-papers a { color:var(--plum); text-underline-offset:.18em; }
+  .dib-papers h3 a { text-decoration:none; }
+  .dib-papers h3 a::after { content:""; display:inline-block; width:.64em; height:.64em;
+    margin-left:.34em; vertical-align:.05em;
+    background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M2 14L14 2M3 2h11v11' fill='none' stroke='%2373558c' stroke-width='1.85'/%3E%3C/svg%3E"); }
+  .dib-papers a:hover, .dib-papers summary:hover { text-decoration:underline; }
+  .dib-papers .imprint { font-size:.82rem; color:var(--muted); display:flex; align-items:baseline; gap:.28rem .85rem; flex-wrap:wrap; }
+  .dib-papers .imprint a { color:inherit; text-decoration-color:#aa9ab9; }
+  .dib-papers .imprint a:hover { color:var(--plum); }
+  .dib-papers details { margin-top:.5rem; }
+  .dib-papers summary { list-style:none; color:var(--plum); cursor:pointer; font-weight:600; font-size:.83rem;
+    width:fit-content; padding:.15rem .4rem .15rem 0; }
+  .dib-papers summary::-webkit-details-marker { display:none; }
+  .dib-papers summary::before { content:"+"; display:inline-block; width:1.1em; font-weight:400; }
+  .dib-papers details[open] summary::before { content:"−"; }
+  .dib-papers .text { max-width:72ch; padding:.15rem 0 .25rem 1rem; margin:.48rem 0 .25rem;
+    border-left:2px solid #bcabcc; line-height:1.65; }
+  .dib-papers .text p { margin:0; font-size:.94rem; line-height:inherit; }
+  .dib-papers .end { display:flex; justify-content:space-between; flex-wrap:wrap; gap:.7rem;
+    border-top:1px solid var(--rule); padding:1rem 0; font-size:.86rem; }
+  .dib-papers :focus-visible { outline:2px solid #674887; outline-offset:3px; }
+  @media (max-width:38em) {
+    .dib-papers article { grid-template-columns:minmax(0,1fr); gap:.32rem; }
+    .dib-papers h3 { font-size:1.14rem; }
+    .dib-papers summary { padding:.38rem .5rem .38rem 0; font-size:.91rem; }
+    .dib-papers .imprint { font-size:.86rem; }
+  }
+</style>
 
-{% include base_path %}
+<div class="dib-papers">
+  {% comment %}Also accept new _publications manuscripts with arxiv or doi identifiers.{% endcomment %}
+  {% assign papers = page.papers %}
+  {% for entry in site.publications %}
+    {% if entry.category != 'manuscripts' %}{% continue %}{% endif %}
+    {% if entry.arxiv or entry.doi %}
+      {% assign duplicate = nil %}
+      {% if entry.doi %}{% assign duplicate = papers | where: "doi", entry.doi | first %}{% endif %}
+      {% if entry.arxiv and duplicate == nil %}{% assign duplicate = papers | where: "arxiv", entry.arxiv | first %}{% endif %}
+      {% unless duplicate %}{% assign papers = papers | unshift: entry %}{% endunless %}
+    {% endif %}
+  {% endfor %}
+  {% assign headings = "Selected publications|Other publications and preprints" | split: "|" %}
+  {% for heading in headings %}
+    {% assign featured = forloop.first %}
+    {% assign heading_shown = false %}
+    {% for paper in papers %}
+      {% if featured and paper.selected != true %}{% continue %}{% endif %}
+      {% if featured == false and paper.selected == true %}{% continue %}{% endif %}
+      {% unless heading_shown %}<h2>{{ heading }}</h2>{% assign heading_shown = true %}{% endunless %}
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
+      {% assign target = "" %}
+      {% if paper.arxiv and paper.arxiv != empty %}
+        {% assign target = "https://arxiv.org/abs/" | append: paper.arxiv %}
+      {% elsif paper.doi and paper.doi != empty %}
+        {% assign target = "https://doi.org/" | append: paper.doi %}
       {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
+      {% assign year = paper.date | date: "%Y" | default: paper.year %}
+      {% assign abstract = paper.abstract | default: paper.excerpt %}
+      {% if paper.source and abstract == nil %}
+        {% assign record = site.publications | where: "permalink", paper.source | first %}
+        {% assign abstract = record.excerpt %}
+      {% endif %}
+
+      <article>
+        <time datetime="{{ year }}">{{ year }}</time>
+        <div>
+          <h3>{% if target != empty %}<a href="{{ target | escape }}">{{ paper.title | escape }}</a>{% else %}{{ paper.title | escape }}{% endif %}</h3>
+          {% if paper.authors %}<p>{{ paper.authors | escape | replace: "A. Dib", "<strong>A. Dib</strong>" }}</p>{% endif %}
+          <p class="imprint">
+            {% if paper.doi and paper.doi != empty %}
+              <a href="https://doi.org/{{ paper.doi | escape }}">{{ paper.journal | default: paper.venue | default: "Published article" | escape }}</a>
+            {% elsif paper.journal %}<span>{{ paper.journal | escape }}</span>
+            {% elsif paper.arxiv %}<span>Preprint</span>{% endif %}
+            {% if paper.arxiv and paper.arxiv != empty %}<a href="https://arxiv.org/abs/{{ paper.arxiv | escape }}">arXiv:{{ paper.arxiv }}</a>{% endif %}
+          </p>
+          {% if abstract or paper.summary %}
+            <details>
+              <summary>{% if abstract %}Abstract{% else %}Summary{% endif %}</summary>
+              <div class="text">
+                {{ abstract | default: paper.summary | markdownify }}
+                {% if abstract == nil and paper.arxiv %}<a href="{{ target | escape }}">Full abstract on arXiv</a>{% endif %}
+              </div>
+            </details>
+          {% endif %}
+        </div>
+      </article>
     {% endfor %}
   {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+  <div class="end">
+    <a href="{{ site.author.inspirehep | default: site.author.arxiv | default: 'https://inspirehep.net/authors/2732646' | escape }}">Full record on INSPIRE-HEP</a>
+    <a href="{{ '/talks/' | relative_url }}">Conferences and seminars →</a>
+  </div>
+</div>

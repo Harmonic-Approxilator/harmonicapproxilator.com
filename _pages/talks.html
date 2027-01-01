@@ -1,16 +1,157 @@
 ---
 layout: archive
-title: "Talks and presentations"
+title: "Conferences and seminars"
 permalink: /talks/
 author_profile: true
+redirect_from:
+  - /conferences/
+
+# Entries appear in the order below. Use YYYY-MM for dates.
+# Optional fields: url (programme or slides), photo (filename in /images/),
+# photo_alt, credit, credit_url and abstract. Omit a photo to use the full row for text.
+conferences:
+  - title: "Dispersion relations and gauge structure of generalised non-linear electrodynamics (GNLED)"
+    date: "2026-08"
+    kind: "Invited talk"
+    event: "Workshop on Generalised Maxwell Theories"
+    place: "Bremen, Germany"
+    url: "https://www.zarm.uni-bremen.de/gmt2026/schedule.html#dib"
+
+  - title: "GNLED: classical picture and effective mass generation"
+    date: "2025-10"
+    kind: "Contributed talk"
+    event: "Quantum Universe"
+    place: "Avellino, Italy"
+    url: "https://www.quantumuniverse.it/program-2025/"
+
+  - title: "Extended theories of electromagnetism: effective mass in non-linear theories"
+    date: "2024-08"
+    kind: "Contributed talk"
+    event: "Heraeus Seminar on Developments, Problems, and Extensions of Electrodynamics"
+    place: "Bad Honnef, Germany"
+    url: "https://indico.global/event/6745/attachments/28215/48941/Bi%20FG%20booklet%20with%20abstracts.pdf#page=18"
+    photo: "BadHonnef.jpg"
+    photo_alt: "Heraeus Seminar participants outside the Physikzentrum in Bad Honnef, August 2024"
+    source: "/publication/BadHonnefpres"
+
+  - title: "Galactic rotation curves in the light of extended theories of electromagnetism"
+    date: "2024-07"
+    kind: "Invited talk"
+    event: "17th Marcel Grossmann Meeting"
+    place: "Pescara, Italy"
+    url: "https://indico.icranet.org/event/8/contributions/1585/"
+    photo: "group_small.jpg"
+    photo_alt: "Participants at the 17th Marcel Grossmann Meeting in Pescara, July 2024"
+    credit: "Roberto Di Blasio"
+    credit_url: "https://indico.icranet.org/event/8/page/52-group-photo"
+    source: "/publication/MG17pres"
+
+seminars:
+  - title: "Theoretical structure and cosmological implications of Generalised Electromagnetism"
+    date: "2026-11"
+    event: "Institute for Theoretical Physics, Utrecht University"
+    place: "Utrecht, Netherlands"
+
+  - title: "Generalised Non-Linear Electrodynamics: A different light on photons"
+    date: "2026-11"
+    event: "GeoMPhys group, CUNEF University"
+    place: "Madrid, Spain"
+
+  - title: "Dispersion relations and gauge structure of GNLED"
+    date: "2026-07"
+    event: "Laboratory of Theoretical Physics, University of Tartu"
+    place: "Tartu, Estonia"
+
+  - title: "Mass generation in generalised non-linear electrodynamics"
+    date: "2025-11"
+    event: "Cosmology and Gravity team, IPhT Paris-Saclay"
+    place: "Paris, France"
+
+  - title: "Mass generation in generalised non-linear electrodynamics"
+    date: "2025-06"
+    event: "SPACE team, Scuola Superiore Meridionale"
+    place: "Naples, Italy"
+    source: "/publication/SSMPres"
 ---
 
-{% if site.talkmap_link == true %}
+<style>
+  .dib-talks { --plum:#4b236f; --ink:#302c36; --muted:#62586c; --rule:#d8d0df; max-width:52rem; color:var(--ink); }
+  .dib-talks h2 { display:flex; gap:1em; align-items:center; margin:2.1rem 0 .1rem;
+    color:var(--plum); font-size:.76rem; letter-spacing:.12em; text-transform:uppercase; }
+  .dib-talks h2::after { content:""; height:1px; background:#b9a6ca; flex:1; }
+  .dib-talks article { display:grid; grid-template-columns:5.1rem minmax(0,1fr); gap:1rem;
+    align-items:start; padding:1.28rem 0; }
+  .dib-talks article + article { border-top:1px solid var(--rule); }
+  .dib-talks article.with-photo { grid-template-columns:5.1rem minmax(0,1fr) 27%; }
+  .dib-talks time { font-size:.86rem; padding-top:.13rem; color:#674887; font-variant-numeric:tabular-nums; }
+  .dib-talks h3 { margin:0; font:bold 1.17rem/1.26 Georgia,serif; text-wrap:pretty; }
+  .dib-talks a { color:var(--plum); text-underline-offset:.18em; }
+  .dib-talks h3 a { text-decoration:none; }
+  .dib-talks h3 a::after { content:""; display:inline-block; width:.64em; height:.64em;
+    margin-left:.34em; vertical-align:.05em;
+    background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M2 14L14 2M3 2h11v11' fill='none' stroke='%2373558c' stroke-width='1.85'/%3E%3C/svg%3E"); }
+  .dib-talks a:hover, .dib-talks summary:hover { text-decoration:underline; }
+  .dib-talks p { margin:.4rem 0 0; line-height:1.48; font-size:.9rem; }
+  .dib-talks .place { color:var(--muted); font-size:.83rem; }
+  .dib-talks details { margin-top:.55rem; }
+  .dib-talks summary { list-style:none; color:var(--plum); font-size:.83rem; font-weight:600; cursor:pointer; width:fit-content; }
+  .dib-talks summary::-webkit-details-marker { display:none; }
+  .dib-talks summary::before { content:"+"; display:inline-block; width:1.1em; font-weight:400; }
+  .dib-talks details[open] summary::before { content:"−"; }
+  .dib-talks figure { display:block; margin:0; }
+  .dib-talks figure img { width:100%; height:auto; display:block; margin:0; border-radius:.25rem; }
+  .dib-talks .photo { display:block; cursor:zoom-in; }
+  .dib-talks figcaption { margin:.35rem 0 0; font-family:inherit; font-style:normal;
+    font-size:.72rem; color:var(--muted); line-height:1.4; }
+  .dib-talks figcaption a { color:inherit; }
+  .dib-talks .end { display:block; border-top:1px solid var(--rule); padding:1rem 0; font-size:.86rem; }
+  .dib-talks :focus-visible { outline:2px solid #674887; outline-offset:3px; }
+  @media (max-width:65em) {
+    .dib-talks article, .dib-talks article.with-photo { grid-template-columns:minmax(0,1fr); gap:.4rem; }
+    .dib-talks figure { width:100%; max-width:26rem; margin-top:.5rem; }
+    .dib-talks summary { padding:.3rem .5rem .3rem 0; font-size:.9rem; }
+  }
+</style>
 
-<p style="text-decoration:underline;"><a href="/talkmap.html">See a map of all the places I've given a talk!</a></p>
-
-{% endif %}
-
-{% for post in site.talks reversed %}
-  {% include archive-single-talk.html %}
-{% endfor %}
+<div class="dib-talks">
+  {% assign groups = "conferences,seminars" | split: "," %}
+  {% for group in groups %}
+    {% assign entries = page[group] %}
+    {% if entries.size > 0 %}<h2>{{ group | capitalize }}</h2>{% endif %}
+    {% for talk in entries %}
+      {% assign photo = nil %}
+      {% if talk.photo and talk.photo != empty %}
+        {% assign path = "/images/" | append: talk.photo %}
+        {% assign photo = site.static_files | where: "path", path | first %}
+      {% endif %}
+      {% assign note = talk.abstract %}
+      {% if talk.source and note == nil %}
+        {% assign record = site.publications | where: "permalink", talk.source | first %}
+        {% assign note = record.excerpt %}
+      {% endif %}
+      <article{% if photo %} class="with-photo"{% endif %}>
+        <time datetime="{{ talk.date }}">{{ talk.date | append: "-01" | date: "%b %Y" }}</time>
+        <div>
+          <h3>{% if talk.url and talk.url != empty %}<a href="{{ talk.url | escape }}">{{ talk.title | escape }}</a>{% else %}{{ talk.title | escape }}{% endif %}</h3>
+          <p>{{ talk.event | escape }}</p>
+          <p class="place">{{ talk.place | escape }}{% if talk.kind %} · {{ talk.kind | escape }}{% endif %}</p>
+          {% if note %}
+            <details><summary>{% if talk.abstract %}Abstract{% else %}Presentation details{% endif %}</summary>
+              {{ note | replace: "Hereaus Seminar", "Heraeus Seminar" | replace: "Seventeeth", "Seventeenth" | markdownify }}
+            </details>
+          {% endif %}
+        </div>
+        {% if photo %}
+          {% assign image_url = photo.path | relative_url %}
+          <figure>
+            <a class="photo" href="{{ image_url | escape }}" aria-label="Enlarge group photo from {{ talk.event | escape }}">
+              <img src="{{ image_url | escape }}" alt="{{ talk.photo_alt | default: talk.event | escape }}" loading="lazy" decoding="async">
+            </a>
+            {% if talk.credit %}<figcaption>Photo by {% if talk.credit_url %}<a href="{{ talk.credit_url | escape }}">{{ talk.credit | escape }}</a>{% else %}{{ talk.credit | escape }}{% endif %}</figcaption>{% endif %}
+          </figure>
+        {% endif %}
+      </article>
+    {% endfor %}
+  {% endfor %}
+  <a class="end" href="{{ '/publications/' | relative_url }}">← Publications</a>
+</div>

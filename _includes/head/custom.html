@@ -28,30 +28,68 @@
 <!-- Support for MatJax -->
 <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-{% if page.url == "/" or page.url == "/cv/" %}
 <style>
   .masthead,
-.masthead__inner-wrap,
-.greedy-nav,
-.greedy-nav .hidden-links {
-  background-color: #302039;
-}
+  .masthead__inner-wrap,
+  .greedy-nav,
+  .greedy-nav .hidden-links {
+    background-color: #302039;
+  }
 
-.masthead a,
-.masthead a:hover {
-  color: #F2EDF5;
-}
+  .masthead a,
+  .masthead a:hover {
+    color: #F2EDF5;
+  }
 
-.greedy-nav button {
-  background-color: #302039;
-}
+  .greedy-nav button {
+    background-color: #302039;
+  }
 
-.greedy-nav .navicon,
-.greedy-nav .navicon::before,
-.greedy-nav .navicon::after {
-  background-color: #F2EDF5;
-}
+  .greedy-nav .navicon,
+  .greedy-nav .navicon::before,
+  .greedy-nav .navicon::after {
+    background-color: #F2EDF5;
+  }
+</style>
+
+{% if page.url == "/" or page.url == "/cv/" %}
 <style>
+  #main {
+    color: #302C36;
+  }
+
+  #main h1,
+  #main h2,
+  #main .author__name,
+  #main .page__content a,
+  #main .archive a {
+    color: #4B236F;
+  }
+
+  #main h3,
+  #main .archive strong,
+  #main li::marker,
+  #main .page__content a:hover,
+  #main .archive a:hover {
+    color: #674887;
+  }
+
+  #main .author__pronouns,
+  #main #recent-visits span {
+    color: #62586C;
+  }
+
+  {% if page.url == "/cv/" %}
+  #main .archive h3,
+  #main .archive h4,
+  #main .archive strong {
+    color: #000000;
+  }
+  {% endif %}
+</style>
+{% endif %}
+{% if page.url == "/" or page.url == "/cv/" %}
+
 <style>
   #main {
     color: #302C36;

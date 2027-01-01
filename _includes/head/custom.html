@@ -54,6 +54,13 @@
   #main #recent-visits span {
     color: #62586C;
   }
+  {% if page.url == "/cv/" %}
+  #main .archive h3,
+  #main .archive h4,
+  #main .archive strong {
+    color: #000000;
+  }
+{% endif %}
 </style>
 {% endif %}
 <!-- end custom head snippets -->

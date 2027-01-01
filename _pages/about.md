@@ -27,18 +27,18 @@ I'm also extremely interested in General Relativity, Classical and Quantum Field
 
 ## Recent visits
 Institute of Theoretical Physics (Utrecht)
-![pic](master/images/Utrecht.jpg){: width="200"px}
+![pic](images/Utrecht.jpg){: width="200"px}
 
 GeoMPhys group- CUNEF (Madrid)
-![pic](master/images/Madrid.jpg){: width="200"px}
+![pic](images/Madrid.jpg){: width="200"px}
 
 Theoretical physics lab- Institute of Physics (Tartu)
-![pic](master/images/Tartu.jpg){: width="200"px}
+![pic](images/Tartu.jpg){: width="200"px}
 
 Scuola Superiore Meridionale (Napoli) - May 2026
 
 Scuola Superiore Meridionale (Napoli) - June 2025
-![pic](master/images/SSM.jpg){: width="200"px}
+![pic](images/SSM.jpg){: width="200"px}
 
 ## Other hobbies
 In my free time, I like to read about the philosophy of science, comic books , play video games (especially RPGs), watch movies and drink coffee (I went down the espresso rabbit hole a while ago). I also have been practicing Muay thai for some years now semi-regularly. 

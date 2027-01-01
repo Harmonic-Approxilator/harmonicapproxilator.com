@@ -8,7 +8,7 @@ excerpt: "Photon mass, gauge symmetry and the propagation of light in electromag
 
 # Generalised Electrodynamics 
 {% include maxwell-hexagon.html %}
-<p>
+<p  class="gnled" style="margin-top: 1.8em;">
   My collaborators and I developed
   <a href="https://doi.org/10.1140/epjc/s10052-026-15308-9">
     Generalised Non-Linear Electrodynamics (GNLED)</a>,
@@ -18,7 +18,7 @@ excerpt: "Photon mass, gauge symmetry and the propagation of light in electromag
   and then showed how such background can generate an effective photon mass.
 </p>
 
-<p>
+<p  class="gnled">
   The search for the
   <a href="https://arxiv.org/abs/2609.39470">
     gauge structure of GNLED</a>

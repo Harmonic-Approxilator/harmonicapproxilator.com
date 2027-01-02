@@ -56,6 +56,25 @@ excerpt: "Photon mass, gauge symmetry and the propagation of light in electromag
 # Classification of field theories
 
 <style>
+  #electrodynamics-in-curved-spacetime {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  margin: 1.1em 0 0.4em;
+  line-height: 1.26;
+}
+
+#electrodynamics-in-curved-spacetime::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #928598;
+}
+
+#electrodynamics-in-curved-spacetime + p,
+#electrodynamics-in-curved-spacetime + p + p {
+  margin-bottom: 0.6em;
+}
   #main .page__title {
   color: #302039;
 }

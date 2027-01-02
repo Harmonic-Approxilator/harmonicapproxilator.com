@@ -52,7 +52,11 @@ excerpt: "Photon mass, gauge symmetry and the propagation of light in electromag
 </p>
 
 
-# (Modified) Gravity 
+# Gravitation
+### Photons on geodesics 
+Once the propagation of light is modified, its relation with spacetime geometry becomes difficult
+to leave aside. One point of contact is the gravitational self-force problem for photons. With my former PhD advisor we try to figure out how photons can back-react on gravitational backgrounds, and how such a back-reaction could be interpreted phenomenologically.  
+### Modified Gravity
 <p>
   Much like Maxwell's electromagnetism, Einstein's theory of
   General Relativity can be understood through a handful of

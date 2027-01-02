@@ -27,6 +27,7 @@ excerpt: "Photon mass, gauge symmetry and the propagation of light in electromag
   with two propagating degrees of freedom, gauge invariance
   and a positive-definite Hamiltonian.</strong>
 </p>
+
 ### Electrodynamics in curved spacetime
 <p class="gnled">
   The interplay between electromagnetism and
@@ -54,6 +55,7 @@ excerpt: "Photon mass, gauge symmetry and the propagation of light in electromag
   More broadly, I am interested in quantum field theory in
   curved spacetime, especially inflationary electrodynamics.
 </p>
+
 # (Modified) Gravity 
 # Classification of field theories
 

@@ -1,0 +1,231 @@
+<!-- Place this include below the (Modified) Gravity heading on the Research page. -->
+<div id="gravity-intro">
+  <!-- Introduction -->
+  <p>
+    Much like Maxwell’s electromagnetism, General Relativity has a recipe of its own.
+    In its usual formulation, gravity is described by the curvature of the Levi-Civita
+    connection, which is torsion-free and metric-compatible. The Einstein–Hilbert
+    action is linear in the Ricci scalar <i>R</i>.
+  </p>
+  <p>
+    Extended theories of gravity revisit these choices. In Einstein–Cartan theory,
+    for instance, spacetime can have both curvature and torsion.
+  </p>
+
+  <h3 id="geometric-trinity">The geometric trinity of gravity</h3>
+  <p>
+    The inspiration for <a href="#mx-sketch-title">Maxwell’s hexagon</a> came from
+    a cube. In their <a href="https://doi.org/10.1140/epjc/s10052-025-14440-2">geometrical
+    classification</a>, Capozziello, Cesare and Ferrara use its eight vertices to
+    represent the possible combinations of curvature (<i>R</i>), torsion (<i>T</i>)
+    and non-metricity (<i>Q</i>).
+  </p>
+
+  <!-- Figure. The vector drawing and its labels are defined below the text. -->
+  <figure>
+    <svg class="mg-drawing" role="img" aria-labelledby="mg-title mg-description"
+         xmlns="http://www.w3.org/2000/svg" width="100%">
+      <title id="mg-title">The geometric trinity of gravity</title>
+      <desc id="mg-description">
+        The three axes denote curvature R, torsion T and non-metricity Q.
+        The shaded triangle connects general relativity (GR), its teleparallel
+        equivalent (TEGR) and its symmetric teleparallel equivalent (STEGR).
+        The remaining vertices represent the three pairs, the general case
+        with all three ingredients, and Minkowski space with none.
+      </desc>
+      <svg class="mg-wide" viewBox="0 14 640 467" width="100%" height="100%">
+        <use href="#mg-ink"/>
+        <use href="#mg-wide-labels"/>
+      </svg>
+      <svg class="mg-narrow" viewBox="80 0 480 490" width="100%" height="100%">
+        <use href="#mg-ink"/>
+        <use href="#mg-narrow-labels"/>
+      </svg>
+    </svg>
+    <figcaption>
+      Adapted from <a href="https://link.springer.com/article/10.1140/epjc/s10052-025-14440-2/figures/3">Fig. 3</a>
+      of Capozziello, Cesare &amp; Ferrara (2025).
+    </figcaption>
+  </figure>
+
+  <!-- Discussion -->
+  <p>
+    The shaded triangle joins three equivalent formulations of General Relativity.
+    At its two lower vertices, we recover <strong>Einstein’s equations with a flat
+    connection</strong>. Gravity is then described by torsion (TEGR) or
+    non-metricity (STEGR).
+  </p>
+  <p>
+    We can also keep the geometry of the upper vertex and modify the action.
+    In metric <i>f</i>(<i>R</i>) gravity, we replace the Ricci scalar <i>R</i>
+    in the Einstein–Hilbert action by a non-linear function <i>f</i>(<i>R</i>).
+  </p>
+  <!-- Add more introductory text here. Research results can follow the include in research.md. -->
+
+  <style>
+    /* Standalone preview only. On the site the section inherits the page background and type. */
+    body:has(> #gravity-intro:only-child) {
+      background: #b8b3bf;
+      color: #302c36;
+      margin: 1.4em auto;
+      max-width: 770px;
+      padding: 0 1em;
+      font: 18px/1.5 Arial, sans-serif;
+    }
+    #gravity-intro {
+      --mg-ink: #211b26;
+      --mg-plum: #43205d;
+      --mg-pen: #582051;
+      --mg-pencil: #4c4153;
+      --mg-serif: Georgia, "Times New Roman", serif;
+      container-type: inline-size;
+      font: inherit;
+      color: inherit;
+    }
+    #gravity-intro p { margin: 0; font: inherit; text-wrap: pretty; }
+    #gravity-intro p + p { margin-top: .6em; }
+    #gravity-intro a, #gravity-intro a:visited {
+      color: #4b236f;
+      text-decoration: underline;
+      text-decoration-color: #67488780;
+      text-underline-offset: 3px;
+    }
+    #gravity-intro a:hover, #gravity-intro a:focus-visible {
+      color: #302039;
+      text-decoration-color: currentColor;
+    }
+    #gravity-intro h3, #gravity-intro ~ #modified-gravity-and-modified-light {
+      display: flex;
+      align-items: center;
+      gap: 1em;
+      font: bold 1.25em/1.26 Georgia, "Times New Roman", serif;
+      margin: 1.1em 0 .4em;
+      padding: 0;
+      border: 0;
+      color: #43205d;
+    }
+    #gravity-intro h3::after, #gravity-intro ~ #modified-gravity-and-modified-light::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: #928598;
+    }
+    #gravity-intro figure { display: block; margin: .85em 0 .8em; }
+    #gravity-intro .mg-drawing {
+      display: block;
+      width: 100%;
+      max-width: 576px;
+      height: auto;
+      aspect-ratio: 640 / 467;
+      margin: 0 auto;
+      color: var(--mg-ink);
+      font-family: var(--mg-serif);
+    }
+    #gravity-intro .mg-narrow { display: none; }
+    #gravity-intro figcaption {
+      margin: .4em 0 0;
+      color: var(--mg-pencil);
+      font: italic .75em/1.4 Arial, sans-serif;
+      text-align: right;
+      text-wrap: pretty;
+    }
+    #gravity-intro .mg-model { font-weight: bold; fill: var(--mg-plum); }
+    #gravity-intro .mg-axis { font-style: italic; fill: var(--mg-ink); }
+    #gravity-intro .mg-other { font-style: italic; fill: var(--mg-pencil); }
+    @container (max-width: 510px) {
+      #gravity-intro .mg-wide { display: none; }
+      #gravity-intro .mg-narrow { display: block; }
+      #gravity-intro .mg-drawing { max-width: 405px; aspect-ratio: 480 / 490; }
+      #gravity-intro h3 { gap: .55em; }
+    }
+  </style>
+
+  <!-- Shared drawing. No bitmap, external fonts or JavaScript. -->
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"
+       width="0" height="0" style="position:absolute;overflow:hidden">
+    <defs>
+      <!-- Wide labels -->
+      <g id="mg-wide-labels">
+        <g class="mg-model" font-size="24">
+          <text x="364" y="40" text-anchor="middle">GR</text>
+          <text x="135" y="365" text-anchor="end">TEGR</text>
+          <text x="517" y="384">STEGR</text>
+        </g>
+        <g class="mg-axis" font-size="18">
+          <text x="364" y="63" text-anchor="middle">Curvature</text>
+          <text x="135" y="388" text-anchor="end">Torsion</text>
+          <text x="517" y="407">Non-metricity</text>
+        </g>
+        <g class="mg-other" font-size="19">
+          <text x="128" y="141" text-anchor="end">R, T</text>
+          <text x="500" y="159">R, Q</text>
+          <text x="276" y="467" text-anchor="middle">T, Q</text>
+          <text x="277" y="230">R, T, Q</text>
+          <text x="366" y="305" text-anchor="end" font-size="16.5">Minkowski</text>
+        </g>
+      </g>
+      <!-- Narrow labels move below the two lower corners. -->
+      <g id="mg-narrow-labels">
+        <g class="mg-model" font-size="26">
+          <text x="364" y="30" text-anchor="middle">GR</text>
+          <text x="145" y="410" text-anchor="middle">TEGR</text>
+          <text x="480" y="429" text-anchor="middle">STEGR</text>
+        </g>
+        <g class="mg-axis" font-size="21">
+          <text x="364" y="56" text-anchor="middle">Curvature</text>
+          <text x="145" y="437" text-anchor="middle">Torsion</text>
+          <text x="480" y="456" text-anchor="middle">Non-metricity</text>
+        </g>
+        <g class="mg-other" font-size="21">
+          <text x="134" y="114" text-anchor="middle">R, T</text>
+          <text x="497" y="130" text-anchor="middle">R, Q</text>
+          <text x="276" y="472" text-anchor="middle">T, Q</text>
+          <text x="277" y="231">R, T, Q</text>
+          <text x="366" y="305" text-anchor="end" font-size="18.5">Minkowski</text>
+        </g>
+      </g>
+      <pattern id="mg-hatch" width="13" height="32" patternUnits="userSpaceOnUse" patternTransform="rotate(34)">
+        <path d="M1 0Q1.5 16 1 32M7.8 0Q7 17 7.8 32" stroke="var(--mg-pen)" stroke-width=".8" opacity=".24" fill="none"/>
+      </pattern>
+      <g id="mg-dot">
+        <ellipse rx="3.8" ry="3.55" fill="currentColor"/>
+        <path d="M-3.5 -1.5 Q-1 -5.2 1.9 -3.6 T2.8 2.9 Q-.6 4.8 -3 2.5 Q-5 .3 -1.9 -2.6" stroke="currentColor" fill="none"/>
+      </g>
+      <g id="mg-ring" color="var(--mg-pen)">
+        <use href="#mg-dot" transform="scale(1.2)"/>
+        <path d="M-10.7 -.6 C-8.8 -13 7.3 -14.6 10.1 -3.2 C14.4 10.1 .7 13.4 -6.5 9.2 C-14.4 5.2 -13.1 -4.7 -7 -8.7 Q-.4 -13.1 6.7 -10.5" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M-6.7 9.9 Q-14.4 2.8 -9.1 -6 M7.8 -8.5 Q16.1 2.9 6.5 9.3" stroke="currentColor" stroke-width=".9" opacity=".78"/>
+      </g>
+      <g id="mg-ink" fill="none" stroke-linecap="round" stroke-linejoin="round" color="var(--mg-ink)">
+        <!-- Edges meeting at the far corner -->
+        <path stroke="var(--mg-pencil)" stroke-width="1.3" stroke-dasharray="4.3 5.2" opacity=".75"
+              d="M263.59 205.06C238 188 181 158 144.44 135.14 M263.59 205.06C311 191 415 171 482.89 153.54 M263.59 205.06C270 256 270 367 276.25 439.38"/>
+        <!-- The geometric trinity -->
+        <path d="M363.75 83.62L157.11 369.46L495.56 387.86Z" fill="var(--mg-pen)" opacity=".036"/>
+        <path d="M363.75 83.62L157.11 369.46L495.56 387.86Z" fill="url(#mg-hatch)" stroke="var(--mg-pen)" stroke-opacity=".68" stroke-width=".95"/>
+        <!-- Edges and pencil lines -->
+        <path stroke="currentColor" stroke-width="1.9"
+              d="M363.75 83.62C316 98 212 117 144.44 135.14C146 187 154 297 157.11 369.46C184 383 239 419 276.25 439.38C324 425 428 406 495.56 387.86C494 335 486 226 482.89 153.54C456 140 401 102 363.75 83.62Z"/>
+        <path stroke="currentColor" stroke-width="1.82" opacity=".95"
+              d="M376.41 317.94C371 266 369 156 363.75 83.62 M376.41 317.94C328 331 225 353 157.11 369.46 M376.41 317.94C401 335 459 364 495.56 387.86"/>
+        <path stroke="currentColor" stroke-width=".88" opacity=".67"
+              d="M370 79Q255 113 136 135 M145 133Q149 252 158 376 M153 369Q218 402 283 445 M269 444Q385 410 501 389 M495 391Q491 271 482 151 M489 155Q423 125 362 81 M378 320Q368 201 365 76 M378 316Q267 345 153 369 M370 312Q435 345 500 389"/>
+        <!-- Vertices -->
+        <use href="#mg-dot" x="376.41" y="317.94"/>
+        <use href="#mg-dot" x="144.44" y="135.14"/>
+        <use href="#mg-dot" x="482.89" y="153.54"/>
+        <use href="#mg-dot" x="276.25" y="439.38"/>
+        <use href="#mg-dot" x="263.59" y="205.06"/>
+        <use href="#mg-ring" transform="translate(363.75 83.62) rotate(49)"/>
+        <use href="#mg-ring" transform="translate(157.11 369.46) rotate(98)"/>
+        <use href="#mg-ring" transform="translate(495.56 387.86) rotate(196)"/>
+        <!-- Handwritten R, T and Q -->
+        <g stroke="currentColor" stroke-width="2">
+          <path transform="translate(391 224) scale(.9)" d="M-10 12 C-6 7 -4 -2 -1 -11 M-12 -6 C-12 -12 12 -18 10 -10 C9 -4 -1 -1 -5 .1 C-1 -.8 1 4 3 8 C6 15 10 16 13 12"/>
+          <path transform="translate(229 333) scale(.9)" d="M-11 -7 C-12 -12 -6 -11 1 -11 C9 -10 11 -10 14 -13 M3 -10 C.5 -4 -2 6 -4 11 Q-6 16 -8 13"/>
+          <path transform="translate(436 331) scale(.9)" d="M6 -11 C2 -15 -10 -7 -11 3 C-12 17 2 14 8 3 C13 -4 12 -14 5 -11 M-8 9 C-5 5 -2 8 2 12 C6 16 10 17 13 13"/>
+        </g>
+      </g>
+    </defs>
+  </svg>
+</div>

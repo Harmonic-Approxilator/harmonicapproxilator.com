@@ -53,6 +53,61 @@ excerpt: "Photon mass, gauge symmetry and the propagation of light in electromag
 
 
 # (Modified) Gravity 
+<p>
+  Much like Maxwell's electromagnetism, Einstein's theory of
+  General Relativity can be understood through a handful of
+  ingredients. In its usual formulation, gravity is described
+  by the curvature of spacetime, with a torsion-free,
+  metric-compatible connection and a gravitational action
+  linear in the Ricci scalar <i>R</i>.
+</p>
+
+<p>
+  Extended theories of gravity tamper with this recipe,
+  relaxing some of the geometrical or dynamical assumptions
+  underlying Einstein's theory.
+</p>
+
+<p class="gnled">
+  Interestingly, the inspiration for
+  <a href="#mx-sketch-title">Maxwell's hexagon</a>
+  came from gravity itself. In their work on the
+  <a href="https://doi.org/10.1140/epjc/s10052-025-14440-2">
+    Extended Geometric Trinity of Gravity</a>,
+  Capozziello, Cesare and Ferrara illustrate how gravitational
+  theories can be classified according to three geometrical
+  ingredients: curvature (<i>R</i>), torsion (<i>T</i>)
+  and non-metricity (<i>Q</i>).
+</p>
+
+<figure style="margin: 1.2em auto; max-width: 700px;">
+  <img src="{{ '/images/gravity-cube.png' | relative_url }}"
+       alt="The geometric trinity of gravity. GR, TEGR and
+            STEGR occupy three distinct vertices of the
+            gravitational cube."
+       style="display: block; width: 100%; height: auto;">
+</figure>
+
+<p>
+  What I find particularly fascinating about this construction
+  is that <strong>one can move between vertices without changing
+  the gravitational dynamics, and change the gravitational
+  dynamics without moving between vertices.</strong>
+</p>
+
+<p>
+  Indeed, General Relativity admits three dynamically equivalent
+  formulations, respectively built upon curvature, torsion and
+  non-metricity. Conversely, replacing the Ricci scalar
+  <i>R</i> by a non-linear function <i>f</i>(<i>R</i>) in the
+  Einstein–Hilbert action allows us to extend Einstein's theory
+  while remaining at the very same vertex of the cube.
+</p>
+### Modified gravity and modified light
+
+If we allow ourselves to generalise the curvature invariant
+<i>R</i>, why should we leave the Maxwell invariant
+<i>ℱ</i> untouched?
 # Classification of field theories
 
 <style>

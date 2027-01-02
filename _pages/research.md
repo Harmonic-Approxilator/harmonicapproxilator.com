@@ -56,6 +56,20 @@ excerpt: "Photon mass, gauge symmetry and the propagation of light in electromag
 # Classification of field theories
 
 <style>
+  #main .page__title {
+  color: #302039;
+}
+
+#main .page__content > h1,
+#main .page__content > h2 {
+  color: #4B236F;
+}
+
+#main .page__content > h3 {
+  color: #43205D;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.25em;
+}
   #main .gnled a,
   #main .gnled a:visited {
     color: #4B236F;

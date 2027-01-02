@@ -27,7 +27,33 @@ excerpt: "Photon mass, gauge symmetry and the propagation of light in electromag
   with two propagating degrees of freedom, gauge invariance
   and a positive-definite Hamiltonian.</strong>
 </p>
-# Electrodynamics in curved spacetime
+### Electrodynamics in curved spacetime
+<p class="gnled">
+  The interplay between electromagnetism and
+  spacetime geometry is fascinating to me, particularly in cosmological settings.
+</p>
+
+<p class="gnled">
+  In our recent work on
+  <a href="https://arxiv.org/abs/2612.31501">
+    Generalised Electromagnetism in an expanding Universe</a>,
+  we quantised the theory and computed the energy–momentum
+  tensor at one loop to investigate the quantum backreaction
+  on the gravitational background. We found that, despite the
+  effective photon mass, <strong>both the vacuum and thermal
+  contributions to the energy density scale as radiation
+  at late times.</strong>
+</p>
+
+<p class="gnled">
+  More broadly, I am interested in quantum field theory in
+  curved spacetime, especially inflationary electrodynamics.
+</p>
+
+<p class="gnled">
+  More broadly, I am interested in quantum field theory in
+  curved spacetime, especially inflationary electrodynamics.
+</p>
 # (Modified) Gravity 
 # Classification of field theories
 

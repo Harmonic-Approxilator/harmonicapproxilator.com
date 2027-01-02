@@ -103,6 +103,7 @@ excerpt: "Photon mass, gauge symmetry and the propagation of light in electromag
   Einstein–Hilbert action allows us to extend Einstein's theory
   while remaining at the very same vertex of the cube.
 </p>
+
 ### Modified gravity and modified light
 
 If we allow ourselves to generalise the curvature invariant

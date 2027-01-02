@@ -71,8 +71,7 @@ excerpt: "Photon mass, gauge symmetry and the propagation of light in electromag
   background: #928598;
 }
 
-#electrodynamics-in-curved-spacetime + p,
-#electrodynamics-in-curved-spacetime + p + p {
+#main .page__content p:has(+ p) {
   margin-bottom: 0.6em;
 }
   #main .page__title {

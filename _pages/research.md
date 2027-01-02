@@ -69,7 +69,7 @@ excerpt: "Photon mass, gauge symmetry and the propagation of light in electromag
 </p>
 
 <p class="gnled">
-  Interestingly, the inspiration for
+  The inspiration for
   <a href="#mx-sketch-title">Maxwell's hexagon</a>
   came from gravity itself. In their work on the
   <a href="https://doi.org/10.1140/epjc/s10052-025-14440-2">

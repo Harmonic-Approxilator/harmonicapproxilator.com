@@ -51,10 +51,6 @@ excerpt: "Photon mass, gauge symmetry and the propagation of light in electromag
   curved spacetime, especially inflationary electrodynamics.
 </p>
 
-<p class="gnled">
-  More broadly, I am interested in quantum field theory in
-  curved spacetime, especially inflationary electrodynamics.
-</p>
 
 # (Modified) Gravity 
 # Classification of field theories
